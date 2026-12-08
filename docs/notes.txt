@@ -1,0 +1,27 @@
+What is Carbon Emission?
+
+Carbon emissions refer to the release of carbon dioxide (CO2) into the atmosphere. These emissions mainly come from burning fossil fuels such as coal, oil, and natural gas.
+
+What is Scope 1 Emission?
+
+Scope 1 emissions are direct greenhouse gas emissions from sources owned or controlled by an organization. Examples include fuel combustion in company vehicles, boilers, and industrial equipment.
+
+What is Scope 2 Emission?
+
+Scope 2 emissions are indirect greenhouse gas emissions associated with purchased electricity, steam, heating, and cooling consumed by an organization.
+
+What is Scope 3 Emission?
+
+Scope 3 emissions are all other indirect emissions that occur across an organization's value chain. Examples include business travel, employee commuting, purchased goods, transportation, and waste disposal.
+
+What is Net Zero?
+
+Net Zero means reducing greenhouse gas emissions as much as possible and balancing the remaining emissions through carbon removals.
+
+What is Renewable Energy?
+
+Renewable energy comes from naturally replenished sources such as solar, wind, hydropower, and geothermal energy.
+
+Why is Carbon Accounting Important?
+
+Carbon accounting helps organizations measure, monitor, and report their greenhouse gas emissions. It supports sustainability strategies and climate action.
