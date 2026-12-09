@@ -9,10 +9,20 @@ client = genai.Client()  # reads GEMINI_API_KEY
 
 def load_chunks():
     chunks = []
+
     for file in Path("docs").glob("*.txt"):
         text = file.read_text(encoding="utf-8")
+
+        # DEBUG: Check document loading
+        print("File name:", file.name)
+        print("Document content:", text)
+        print("Content length:", len(text))
+
         for i in range(0, len(text), 600):
             chunks.append(text[i:i + 800])
+
+    print("Total chunks created:", len(chunks))
+
     return chunks
 
 
@@ -20,11 +30,18 @@ def embed(text):
     result = client.models.embed_content(model="gemini-embedding-2", contents=text)
     return np.array(result.embeddings[0].values)
 
-
 @st.cache_resource
 def build_index():
     chunks = load_chunks()
-    return chunks, np.array([embed(c) for c in chunks])
+
+    print("Chunks:", len(chunks))
+
+    vectors = np.array([embed(c) for c in chunks])
+
+    print("Vectors shape:", vectors.shape)
+
+    return chunks, vectors
+
 
 
 def answer(question):
@@ -45,3 +62,4 @@ st.title("My RAG Assistant")
 question = st.text_input("Ask a question")
 if question:
     st.write(answer(question))
+    
